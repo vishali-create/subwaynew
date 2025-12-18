@@ -1,0 +1,93 @@
+header, nav, main, footer {
+    padding: 10px;
+    margin: 10px;
+
+}
+
+body {
+
+    background-color: #aec3b8;   /* light green */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* HEADER */
+header {
+    background-color: #eaabab;
+    color: rgb(120, 171, 120);
+    padding: 20px;
+    border-bottom: 4px solid rgb(189, 208, 189);
+}
+
+nav {
+    background-color: #aed6f1;
+}
+ main{
+    background-color: #d5f5e3;
+    border: 1px solid black;
+ }
+/* H1 */
+h1 {
+    color: darkgreen;
+    margin: 0;
+}
+
+/* PAGE CONTENT */
+p {
+    color: #333;
+    font-size: 16px;
+    margin: 20px;
+}
+
+/* LIST */
+ul {
+    font-weight: bold;
+}
+
+/* IMAGE */
+img {
+    display: block;
+    margin: 20px;
+    border: 3px solid #999;
+    padding: 5px;
+    background-color: #fff;
+    width: 300px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #ffffff;
+    font-size: 14px;
+    color: gray;
+    padding: 15px;
+    margin-top: 30px;
+    border-top: 2px solid #ccc;
+}
+
+.contact {
+  text-align: center;
+  list-style-position: inside;
+  padding: 20px;
+}
+
+.contact li {
+  display: block;
+  margin: 5px 0;
+}
+#copyright {
+  background-color: black;
+  color: white;
+  text-align: right;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  margin-right: 15px;
+}
